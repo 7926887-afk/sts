@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="9f5ea790-041c-451f-94e6-5fc2f57b5633">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ДополнительнаяКолонкаПечатныхФормДокументов" category="Ref">
+				<xr:TypeId>08b7b1e7-63a1-4a8f-ade6-dc044f7caef7</xr:TypeId>
+				<xr:ValueId>ea398a68-1ca3-4026-a734-c4c8785eb653</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ДополнительнаяКолонкаПечатныхФормДокументов" category="Manager">
+				<xr:TypeId>355e22eb-b89a-4f9b-8083-545b907cbf03</xr:TypeId>
+				<xr:ValueId>542d542e-1ddb-42cd-9d19-13ea60a4b131</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ДополнительнаяКолонкаПечатныхФормДокументов" category="List">
+				<xr:TypeId>e337270e-a9b1-4479-8e8f-e4325deb1ddd</xr:TypeId>
+				<xr:ValueId>6d6b20ef-606a-4e3a-8af6-535c9a8beb4e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ДополнительнаяКолонкаПечатныхФормДокументов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>62f8f1c7-319f-4836-9455-eea9d5c5592d</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>
